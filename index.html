@@ -240,7 +240,7 @@ body.lock{overflow:hidden;touch-action:none}
 
 <script>
 window.addEventListener("error",function(e){var s=document.getElementById("status");if(s)s.textContent="화면 오류: "+(e.message||"알 수 없음");});
-{
+(function(){"use strict";
 const CATS={match:"경기",event:"이벤트",occasion:"행사",stream:"방송",apply:"응모",anniv:"기념일"};
 const PLAT={SOOP:"SOOP(숲)",CHZZK:"치지직",YouTube:"YouTube",official:"공식 페이지"};
 const WD=["일","월","화","수","목","금","토"];
@@ -525,7 +525,7 @@ renderFilters();render();
   await pull();setInterval(pull,30*60*1000);
   document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")pull()});
 })();
-}
+})();
 </script>
 </body>
 </html>
