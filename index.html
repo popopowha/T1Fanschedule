@@ -106,6 +106,9 @@ aside h2 small{font-size:12.5px;color:var(--mut);font-weight:400}
 .ctag{font-size:11px;color:var(--tx);background:var(--bgc);border-radius:999px;padding:2px 0;white-space:nowrap;font-weight:500;text-align:center}
 .past .n,.past .ttl>span:first-child,.past .tt,.ev.past{text-decoration:line-through;text-decoration-color:#ffffff80}
 .ev.past,.item.past,.tile.past{opacity:.5}
+.cx .ttl>span:first-child,.cx .tt,.ev.cx,.det.cx h4{text-decoration:line-through;text-decoration-color:#ff5d73cc;text-decoration-thickness:1.5px}
+.ev.cx,.item.cx,.tile.cx{opacity:.6}
+.cxb{font-style:normal;font-size:10.5px;font-weight:700;color:#fff;background:#e4002bcc;border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap;display:inline-block;text-decoration:none}
 .badge{display:inline-block;background:var(--red);color:#fff;font:500 10px/1 "Noto Sans KR";padding:3px 5px;border-radius:4px;margin-right:5px}
 .empty{color:var(--mut);font-size:14px;padding:14px 2px}
 .status{font-size:12.5px;color:var(--mut);margin-top:14px}
@@ -279,7 +282,8 @@ function shown(){return events.filter(e=>!isFan(e)&&(cat(e)==="anniv"||(cat(e)==
 function sortEv(a,b){return (a.date+(a.time||"99")).localeCompare(b.date+(b.time||"99"))}
 function ms(ds,t){const [y,m,d]=ds.split("-").map(Number),[h,mi]=t.split(":").map(Number);return Date.UTC(y,m-1,d,h,mi)-9*3600e3}
 function ongoing(e){if(!reT.test(e.time||""))return onDay(e,todayStr());return isLive(e)}
-function liveTag2(e){return cat(e)!=="anniv"&&ongoing(e)?el("span",{class:"live"+(cat(e)==="stream"?"":" prog")},cat(e)==="stream"?"방송중":"진행중"):null}
+function isCx(e){return e.cancelled===true}
+function liveTag2(e){return cat(e)!=="anniv"&&!isCx(e)&&ongoing(e)?el("span",{class:"live"+(cat(e)==="stream"?"":" prog")},cat(e)==="stream"?"방송중":"진행중"):null}
 function isLive(e){
   if(!reT.test(e.time||""))return false;
   const s=ms(e.date,e.time);let en=reT.test(e.endTime||"")?ms(endDay(e),e.endTime):s+3*3600e3;if(en<=s)en+=864e5;
@@ -322,7 +326,7 @@ function renderCal(){
     const cls="cell"+(d.getUTCMonth()!==m?" out":"")+(d.getUTCDay()===0?" sun":"")+(ds===td?" today":"");
     const c=el("div",{class:cls,role:"button",tabindex:"0","aria-label":fmtDate(ds)+(evs.length?", 일정 "+evs.length+"개":"")},
       el("div",{class:"num"},el("span",{},d.getUTCDate()),null),
-      evs.slice(0,max).map(e=>el("div",{class:"ev c-"+cat(e)+(sessionNew.has(e.id)?" new":"")+(isPast(e)?" past":""),title:e.title},
+      evs.slice(0,max).map(e=>el("div",{class:"ev c-"+cat(e)+(sessionNew.has(e.id)?" new":"")+(isPast(e)?" past":"")+(isCx(e)?" cx":""),title:e.title},
         e.time&&e.date===ds?el("span",{class:"t"},e.time):null,
         el("span",{class:"n"},e.title),
         ds===td?liveTag2(e):null)),
@@ -336,10 +340,10 @@ function renderCal(){
 function fmtShort(ds){const [y,m,d]=ds.split("-").map(Number);return m+"."+d+" ("+WD[new Date(Date.UTC(y,m-1,d)).getUTCDay()]+")"}
 function rowEl(e,grp){
   const nw=sessionNew.has(e.id),[,m,d]=e.date.split("-").map(Number),w=WD[new Date(Date.UTC(...e.date.split("-").map((v,i)=>i===1?v-1:+v))).getUTCDay()];
-  const b=el("button",{class:"item c-"+cc(e)+(nw?" new":"")+(isPast(e)?" past":"")},
+  const b=el("button",{class:"item c-"+cc(e)+(nw?" new":"")+(isPast(e)?" past":"")+(isCx(e)?" cx":"")},
     el("span",{class:"ctag"},isFan(e)?"팬주최":CATS[cat(e)]),
     el("span",{class:"when"},cat(e)==="apply"&&endDay(e)!==e.date?"~"+fmtShort(endDay(e))+" 마감":isFan(e)&&endDay(e)!==e.date?m+"."+d+" ~ "+endDay(e).slice(5).split("-").map(Number).join("."):m+"."+d+" ("+w+")"+(e.time?" "+e.time:"")),
-    el("span",{class:"ttl"},el("span",{},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null)),
+    el("span",{class:"ttl"},el("span",{},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null,isCx(e)?el("em",{class:"cxb"},"취소됨"):null)),
     el("span",{class:"rb"},cat(e)==="apply"||isFan(e)?null:liveTag2(e),(cat(e)==="apply"||isFan(e))&&!saved[e.id]?(()=>{const hd=!!hiddenIds[e.id],m=el("button",{class:"mini"+(hd?" on":""),title:hd?"다시 보이게 하고 담아두기":"이 일정 숨기기"},hd?"담아두기":"관심없음");m.addEventListener("click",ev=>{ev.stopPropagation();if(hd){saved[e.id]=Date.now();persistSaved();undismiss(e.id)}else dismiss(e.id)});return m})():null));
   if(grp&&hiddenIds[e.id])b.classList.add("hid");
   if(cat(e)!=="apply"&&!isFan(e)&&liveTag2(e))b.classList.add("hl");
@@ -383,22 +387,22 @@ function searchLinks(q){const k=encodeURIComponent(q);return [["SOOP","https://w
 function detail(e){
   const p=players(e),links=(Array.isArray(e.links)?e.links:[]).filter(l=>l&&safeUrl(l.url));
   const g=isGrp(),back=el("button",{class:"back"},g?"‹ 전체 목록":"‹ 이 날 일정 목록");back.addEventListener("click",()=>g?showGroup(openDay.slice(1)):showDay(openDay));
-  return el("div",{class:"det c-"+cc(e)},
+  return el("div",{class:"det c-"+cc(e)+(isCx(e)?" cx":"")},
     back,
     el("div",{class:"hero"},
       el("div",{class:"tag"},el("i",{class:"dot"}),isFan(e)?"팬주최":CATS[cat(e)],liveTag2(e)),
-      el("h4",{},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null),
+      el("h4",{},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null,isCx(e)?el("em",{class:"cxb"},"취소됨"):null),
       timeRange(e)?el("div",{class:"big"},timeRange(e)):null,
       el("div",{class:"sub2"},fmtDate(e.date)+(endDay(e)!==e.date?" ~ "+fmtDate(endDay(e)):"")+(e.place?" · "+e.place:""))),
     p.length?el("div",{class:"ppl"},p.map(x=>el("span",{class:"pp"},x))):null,
     e.note?el("p",{class:"memo"},e.note):null,
-    el("div",{class:"links"},links.length?links.map(l=>el("a",{class:"lk "+(PLAT[l.platform]?l.platform:""),href:safeUrl(l.url),target:"_blank",rel:"noopener"},"▶ "+(l.label||"바로가기"),el("small",{},PLAT[l.platform]||""))):el("div",{class:"memo"},cat(e)==="stream"||cat(e)==="match"?"아직 공식 방송 링크가 없어요. 다음 업데이트 때 채워집니다.":"관련 링크가 아직 없어요.")),
+    el("div",{class:"links"},links.length?links.map(l=>el("a",{class:"lk "+(PLAT[l.platform]?l.platform:""),href:safeUrl(l.url),target:"_blank",rel:"noopener"},"▶ "+(l.label||"바로가기"),el("small",{},PLAT[l.platform]||""))):el("div",{class:"memo"},isCx(e)?"취소된 일정이에요.":cat(e)==="stream"||cat(e)==="match"?"아직 공식 방송 링크가 없어요. 다음 업데이트 때 채워집니다.":"관련 링크가 아직 없어요.")),
     el("div",{class:"alts"},searchLinks(typeof e.keyword==="string"&&e.keyword?e.keyword:e.title).map(([n,u])=>el("a",{href:u,target:"_blank",rel:"noopener"},n))));
 }
 function tile(e){
   const nw=sessionNew.has(e.id);
-  const t=el("button",{class:"tile c-"+cc(e)+(nw?" new":"")+(isPast(e)?" past":"")},
-    el("span",{class:"tt"},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null),
+  const t=el("button",{class:"tile c-"+cc(e)+(nw?" new":"")+(isPast(e)?" past":"")+(isCx(e)?" cx":"")},
+    el("span",{class:"tt"},e.title,e.tentative===true?el("em",{class:"tent"},"잠정"):null,isCx(e)?el("em",{class:"cxb"},"취소됨"):null),
     el("span",{class:"tm"},timeRange(e),liveTag2(e)));
   t.addEventListener("click",()=>showEvent(e.id));return t;
 }
@@ -429,7 +433,7 @@ function showLP(e){
 }
 function checkStart(){
   if(!loaded||document.querySelector(".ov.open"))return;const now=Date.now();
-  const e=events.filter(e=>saved[e.id]&&cat(e)!=="anniv"&&reT.test(e.time||"")&&!lpDone[e.id]).find(e=>{const s=ms(e.date,e.time);return now>=s&&now<s+30*60e3});
+  const e=events.filter(e=>saved[e.id]&&!isCx(e)&&cat(e)!=="anniv"&&reT.test(e.time||"")&&!lpDone[e.id]).find(e=>{const s=ms(e.date,e.time);return now>=s&&now<s+30*60e3});
   if(!e)return;lpDone[e.id]=now;try{localStorage.setItem("t1cal-lp",JSON.stringify(lpDone))}catch(x){}showLP(e);
 }
 setInterval(checkStart,20000);
