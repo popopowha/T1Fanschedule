@@ -163,6 +163,30 @@
   "updatedAt": "2026-11-29T05:15:00Z"
  },
  {
+  "id": "debut-oner",
+  "addedAt": "2026-11-29T22:55:00Z",
+  "cat": "anniv",
+  "date": "2021-02-21",
+  "keyword": "오너 데뷔",
+  "links": [
+   {
+    "label": "Oner (Wikipedia)",
+    "platform": "official",
+    "url": "https://en.wikipedia.org/wiki/Oner_(gamer)"
+   }
+  ],
+  "name": "오너 LCK 데뷔",
+  "note": "2021년 2월 21일 LCK 스프링 리브 샌드박스전에서 T1 소속으로 LCK 데뷔(승리).",
+  "place": "",
+  "players": [
+   "오너"
+  ],
+  "recur": "debut",
+  "time": "",
+  "title": "오너 LCK 데뷔",
+  "updatedAt": "2026-11-29T22:55:00Z"
+ },
+ {
   "id": "2026-11-04-1830-thind-ep1",
   "addedAt": "2026-11-28T18:55:00Z",
   "cat": "stream",
@@ -282,6 +306,48 @@
   "time": "14:30",
   "title": "T-hind S7 | Worlds EP.3",
   "updatedAt": "2026-11-28T18:55:00Z"
+ },
+ {
+  "id": "2026-11-16-steelseries-t1-keycap-preorder",
+  "addedAt": "2026-11-30T22:50:00Z",
+  "cat": "apply",
+  "date": "2026-11-16",
+  "endDate": "2027-01-06",
+  "endTime": "",
+  "keyword": "스틸시리즈 T1 에디션 키캡",
+  "links": [
+   {
+    "label": "이투데이 기사 (사전예약 안내)",
+    "platform": "official",
+    "url": "https://www.etoday.co.kr/news/view/2648462"
+   }
+  ],
+  "note": "한정판 풀사이즈 키캡 세트 T1 에디션(사전예약가 107,100원) 사전예약이 2027년 1월 6일까지 진행돼요. 마감 시각은 발표되지 않았어요.",
+  "place": "스틸시리즈 네이버 공식 브랜드스토어",
+  "time": "",
+  "title": "스틸시리즈 T1 에디션 키캡 사전예약",
+  "updatedAt": "2026-11-30T22:50:00Z"
+ },
+ {
+  "id": "2026-11-16-steelseries-t1-mousepad-preorder",
+  "addedAt": "2026-11-30T22:50:00Z",
+  "cat": "apply",
+  "date": "2026-11-16",
+  "endDate": "2026-12-06",
+  "endTime": "",
+  "keyword": "스틸시리즈 T1 에디션 마우스패드",
+  "links": [
+   {
+    "label": "이투데이 기사 (사전예약 안내)",
+    "platform": "official",
+    "url": "https://www.etoday.co.kr/news/view/2648462"
+   }
+  ],
+  "note": "한정판 QcK XXL 마우스패드 T1 에디션(69,000원) 사전예약이 12월 6일까지 진행돼요. 마감 시각은 발표되지 않았어요.",
+  "place": "스틸시리즈 네이버 공식 브랜드스토어",
+  "time": "",
+  "title": "스틸시리즈 T1 에디션 마우스패드 사전예약",
+  "updatedAt": "2026-11-30T22:50:00Z"
  },
  {
   "id": "2026-11-17-1800-thind-ep4",
