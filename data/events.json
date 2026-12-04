@@ -586,6 +586,28 @@
   "updatedAt": "2026-11-28T18:55:00Z"
  },
  {
+  "id": "2026-11-28-1400-t1-everywhere-membership",
+  "addedAt": "2026-12-04T03:05:00Z",
+  "cat": "apply",
+  "date": "2026-11-28",
+  "endDate": "2026-12-06",
+  "endTime": "23:59",
+  "keyword": "T1 Everywhere 멤버십",
+  "links": [
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "T1 멤버십 회원 전용 굿즈 판매와 이벤트가 12월 6일 23:59까지 진행돼요.",
+  "place": "T1 멤버십 (t1.fan)",
+  "players": [],
+  "time": "14:00",
+  "title": "T1 Everywhere 멤버십 전용 굿즈 & 이벤트",
+  "updatedAt": "2026-12-04T03:05:00Z"
+ },
+ {
   "id": "2026-11-29-1200-keria-stream",
   "addedAt": "2026-11-28T18:17:00Z",
   "cat": "stream",
@@ -1222,12 +1244,22 @@
   "keyword": "레드불 리그 오브 잇츠 오운",
   "links": [
    {
+    "label": "SOOP에서 LCK 찾기",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/search?szLocation=total_search&szSearchType=total&szKeyword=LCK"
+   },
+   {
+    "label": "SOOP 중계 안내 기사 (인벤)",
+    "platform": "official",
+    "url": "https://www.inven.co.kr/webzine/news/?news=324168"
+   },
+   {
     "label": "레드불 공식 이벤트 페이지",
     "platform": "official",
     "url": "https://www.redbull.com/us-en/event-series/red-bull-league-of-its-own"
    }
   ],
-  "note": "T1 vs LEC 3팀(카르민 코프·G2·모비스타 KOI) 쇼매치. 행사 14:00 CET(=22:00 KST) 시작, T1 경기는 12/6 01:00부터 잠정. 케리아·제우스는 개인 일정으로 불참. 한국어 중계 플랫폼 미발표(작년엔 SOOP LCK 방송국).",
+  "note": "T1 vs LEC 3팀(카르민 코프·G2·모비스타 KOI) 쇼매치. 행사 14:00 CET(=22:00 KST) 시작. SOOP이 한국어 공식 생중계(캐스터 김수빈, 해설 쿠로·뉴클리어)하고 드롭스 이벤트도 진행해요. 케리아·제우스는 개인 일정으로 불참.",
   "place": "스페인 바르셀로나(바달로나)",
   "players": [
    "운타라",
@@ -1238,7 +1270,7 @@
   ],
   "time": "22:00",
   "title": "레드불 리그 오브 잇츠 오운 2026 개막",
-  "updatedAt": "2026-11-28T18:06:00Z"
+  "updatedAt": "2026-12-04T03:05:00Z"
  },
  {
   "id": "2026-12-06-redbull-t1-matches",
@@ -1249,12 +1281,17 @@
   "keyword": "T1 레드불",
   "links": [
    {
+    "label": "SOOP에서 LCK 찾기",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/search?szLocation=total_search&szSearchType=total&szKeyword=LCK"
+   },
+   {
     "label": "레드불 공식 이벤트 페이지",
     "platform": "official",
     "url": "https://www.redbull.com/us-en/event-series/red-bull-league-of-its-own"
    }
   ],
-  "note": "T1 경기 예정(잠정): 01:00 vs 카르민 코프 → 02:00 vs G2 → 03:00 vs 모비스타 KOI (KST). 시간은 변동될 수 있음.",
+  "note": "T1 경기 예정: 01:00 vs 카르민 코프 → 02:00 vs G2 → 03:00 vs 모비스타 KOI (KST, 변동 가능). SOOP 한국어 생중계.",
   "place": "스페인 바르셀로나",
   "players": [
    "운타라",
@@ -1265,7 +1302,7 @@
   ],
   "time": "01:00",
   "title": "T1 vs KC · G2 · KOI (레드불 쇼매치)",
-  "updatedAt": "2026-11-28T18:06:00Z"
+  "updatedAt": "2026-12-04T03:05:00Z"
  },
  {
   "id": "2026-12-09-2030-razer-faker-fan-event",
