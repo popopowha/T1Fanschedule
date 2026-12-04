@@ -1211,6 +1211,35 @@
   "updatedAt": "2026-11-29T05:00:00Z"
  },
  {
+  "id": "2026-12-04-1100-peyz-birthday-collection",
+  "addedAt": "2026-12-04T03:00:00Z",
+  "cat": "apply",
+  "date": "2026-12-04",
+  "endDate": "2026-12-11",
+  "endTime": "",
+  "keyword": "Peyz Birthday Collection",
+  "links": [
+   {
+    "label": "T1 공식 온라인 스토어",
+    "platform": "official",
+    "url": "https://shop-t1.gg"
+   },
+   {
+    "label": "판매 공지 (인스타그램)",
+    "platform": "official",
+    "url": "https://www.instagram.com/p/DgePHBxkkVp/"
+   }
+  ],
+  "note": "페이즈 생일 기념 컬렉션 판매가 12/4 11시에 열렸어요. 오프라인 매장은 판매 첫날 현장 상황에 따라 구매 수량이 제한될 수 있어요. 종료일 미정.",
+  "place": "T1 플래그십 스토어 강남점·T1 베이스캠프 홍대점·부산점 / 온라인 T1 공식 스토어·ABLY·TMALL",
+  "players": [
+   "페이즈"
+  ],
+  "time": "11:00",
+  "title": "페이즈 생일 굿즈 'Peyz Birthday Collection' 판매",
+  "updatedAt": "2026-12-04T03:00:00Z"
+ },
+ {
   "id": "fan-peyz-bdaycafe-killingspree-2026",
   "addedAt": "2026-11-29T05:00:00Z",
   "cat": "occasion",
@@ -1233,6 +1262,28 @@
   "title": "페이즈 생일카페 'Peyz : Killing Spree'",
   "unofficial": true,
   "updatedAt": "2026-11-29T05:00:00Z"
+ },
+ {
+  "id": "2026-12-04-1300-peyz-basecamp-birthday-set",
+  "addedAt": "2026-12-04T03:00:00Z",
+  "cat": "occasion",
+  "date": "2026-12-04",
+  "keyword": "T1 베이스캠프 페이즈 생일 세트",
+  "links": [
+   {
+    "label": "T1 BASE CAMP 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/t1basecamp/status/2128414977157743034"
+   }
+  ],
+  "note": "PEYZ SET(까르보불닭볶음면+허니버터 갈릭 감자+유자리카노)을 주문하면 페이즈 생일 기념 포토카드 1종을 줘요. 특전 소진 시 마감.",
+  "place": "T1 베이스캠프 강남점·홍대점·부산점 PC CAFE",
+  "players": [
+   "페이즈"
+  ],
+  "time": "13:00",
+  "title": "T1 베이스캠프 페이즈 생일 세트 이벤트 (특전 포카)",
+  "updatedAt": "2026-12-04T03:00:00Z"
  },
  {
   "id": "2026-12-05-redbull-loio",
