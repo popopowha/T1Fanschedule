@@ -184,6 +184,19 @@ body.lock{overflow:hidden;touch-action:none}
 .chip.pl{min-height:26px;padding:0 9px;font-size:12px;min-width:52px}.chip.pl.emo{font-size:16px;padding:0 0 3px}}
 @media(prefers-reduced-motion:no-preference){.live::before{animation:blink 1.4s ease-in-out infinite}}
 @keyframes blink{50%{opacity:.3}}
+
+.vlist{display:flex;flex-direction:column}
+.vid{display:grid;grid-template-columns:104px minmax(0,1fr);gap:11px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.vid:last-child{border-bottom:0}
+.vid .th{width:104px;aspect-ratio:16/9;border-radius:8px;background:#ffffff14;overflow:hidden;position:relative}
+.vid .th img{width:100%;height:100%;object-fit:cover;display:block}
+.vid .th::after{content:"";position:absolute;right:5px;bottom:5px;width:0;height:0;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent;filter:drop-shadow(0 0 2px #000a)}
+.vid .vt{font-size:14px;line-height:1.38;font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vid.new .vt{font-weight:700;color:#fff}
+.vid .vm{font-size:12px;color:var(--mut);margin-top:4px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.vid .chb{font-size:11px;border-radius:999px;padding:1px 7px;background:#ff00001f;color:#ffb8b8;font-weight:500;white-space:nowrap}
+.vid .vnew{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:var(--red);border-radius:4px;padding:0 4px;letter-spacing:.3px}
+.vid:hover .vt{color:var(--redink)}
 </style>
 </head>
 <body>
@@ -216,6 +229,8 @@ body.lock{overflow:hidden;touch-action:none}
     <div class="list apply" id="applyList" style="margin-bottom:22px"></div></div>
     <h2>오늘의 일정 <small id="todayDate"></small></h2>
     <div class="list" id="todayList" style="margin-bottom:22px"></div>
+    <div id="ytWrap" hidden style="margin-bottom:22px"><h2><button class="grpbtn" id="ytHead">새 영상 <span class="gmore" id="ytMore"></span></button> <small>T1 · 페이커 · 케리아 유튜브</small></h2>
+    <div class="vlist" id="ytList"></div></div>
     <h2 id="listTitle">다가오는 일정</h2>
     <div class="list" id="list"></div>
     <div id="fanWrap" hidden style="margin-top:22px"><h2><button class="grpbtn" id="fanHead">팬주최 이벤트 <span class="gmore" id="fanMore"></span></button> <small>비공식 · 국내 팬이 여는 행사</small></h2>
@@ -351,7 +366,7 @@ function rowEl(e,grp){
 }
 function groupItems(k){const td=todayStr();return events.filter(e=>(k==="apply"?cat(e)==="apply"&&!isFan(e):isFan(e)&&fanOK(e))&&endDay(e)>=td).sort(k==="apply"?(a,b)=>endDay(a).localeCompare(endDay(b))||sortEv(a,b):sortEv)}
 const GRP={apply:["응모 · 티켓팅","진행 중이거나 예정된 응모 일정이 없어요."],fan:["팬주최 이벤트","진행 중이거나 예정된 팬주최 이벤트가 없어요."]};
-function showGroup(k){
+function showGroup(k){if(k==="yt")return showVideos();
   $("ov").querySelector(".sheet").classList.remove("party");
   openDay="@"+k;curEv=null;const it=groupItems(k),hc=it.filter(e=>hiddenIds[e.id]).length;
   $("dTitle").replaceChildren(GRP[k][0],el("em",{},"전체 "+it.length+"개"+(hc?" · 숨김 "+hc:"")));
@@ -381,7 +396,7 @@ function renderList(){
   $("listTitle").replaceChildren(...["다가오는 일정",...(sessionNew.size?[el("small",{},"새 일정 "+sessionNew.size+"개")]:[])]);
   $("list").replaceChildren(...(items.length?items.map(e=>rowEl(e)):[el("div",{class:"empty"},!loaded?"불러오는 중…":"예정된 일정이 아직 없어요.")]));
 }
-function render(){renderCal();renderList()}
+function render(){renderCal();renderList();renderVideos()}
 
 function searchLinks(q){const k=encodeURIComponent(q);return [["SOOP","https://www.sooplive.co.kr/search?szLocation=total_search&szSearchType=total&szKeyword="+k],["치지직","https://chzzk.naver.com/search?query="+k],["YouTube","https://www.youtube.com/results?search_query="+k],["T1 유튜브","https://www.youtube.com/@SKTT1"]]}
 function detail(e){
@@ -409,12 +424,22 @@ function tile(e){
 function syncSaveBtn(){const b=$("dSave");if(!curEv){b.hidden=true;$("dHide").hidden=true;return}b.hidden=false;const on=!!saved[curEv];b.setAttribute("aria-pressed",String(on));const ns="http://www.w3.org/2000/svg",sv=document.createElementNS(ns,"svg");sv.setAttribute("viewBox","0 0 24 24");sv.setAttribute("aria-hidden","true");const p=document.createElementNS(ns,"path");p.setAttribute("d","M13 2L4 14h7l-1 8 9-12h-7z");p.setAttribute("fill",on?"currentColor":"none");p.setAttribute("stroke","currentColor");p.setAttribute("stroke-width","2");p.setAttribute("stroke-linejoin","round");sv.append(p);b.replaceChildren(sv,on?"담아둠":"담아두기");
   const ev=events.find(x=>x.id===curEv);const h=$("dHide");h.hidden=!(ev&&(cat(ev)==="apply"||isFan(ev))&&!hiddenIds[ev.id]&&!saved[ev.id]);h.textContent="관심없음"}
 $("dSave").addEventListener("click",()=>{if(!curEv)return;if(saved[curEv])delete saved[curEv];else{saved[curEv]=Date.now();if(hiddenIds[curEv]){delete hiddenIds[curEv];persistHidden()}}syncSaveBtn();render();persistSaved()});
-async function persistHidden(){try{localStorage.setItem("t1cal-hidden",JSON.stringify(hiddenIds))}catch(e){}if(hiddenRef){try{await hiddenRef.set({ids:hiddenIds})}catch(e){}}}
+const KV=(()=>{let p=null;const op=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open("t1cal",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+  return {get:k=>op().then(d=>new Promise(res=>{try{const q=d.transaction("kv").objectStore("kv").get(k);q.onsuccess=()=>res(q.result||null);q.onerror=()=>res(null)}catch(e){res(null)}})).catch(()=>null),
+    set:(k,v)=>op().then(d=>{try{d.transaction("kv","readwrite").objectStore("kv").put(JSON.parse(JSON.stringify(v)),k)}catch(e){}}).catch(()=>{})}})();
+function ckGet(k){try{const m=document.cookie.match(new RegExp("(?:^|; )"+k+"=([^;]*)"));return m?JSON.parse(decodeURIComponent(m[1])):null}catch(e){return null}}
+function ckSet(k,v){try{const o={};for(const i in v)o[i]=1;const s=encodeURIComponent(JSON.stringify(o));if(s.length<3800)document.cookie=k+"="+s+";path=/;max-age=34560000;SameSite=Lax"}catch(e){}}
+function stash(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}KV.set(k,v);ckSet(k.replace(/-/g,"_"),v)}
+async function unstash(k){let o={};try{o=JSON.parse(localStorage.getItem(k)||"{}")||{}}catch(e){o={}}
+  const c=ckGet(k.replace(/-/g,"_")),i=await KV.get(k);const r=Object.assign({},i&&typeof i==="object"?i:{},c&&typeof c==="object"?c:{},o);
+  if(Object.keys(r).length!==Object.keys(o).length)stash(k,r);return r}
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+async function persistHidden(){stash("t1cal-hidden",hiddenIds);if(hiddenRef){try{await hiddenRef.set({ids:hiddenIds})}catch(e){}}}
 function refreshGrp(){if(isGrp()&&!curEv)showGroup(openDay.slice(1))}
 function dismiss(id){hiddenIds[id]=Date.now();render();refreshGrp();persistHidden()}
 function undismiss(id){delete hiddenIds[id];render();refreshGrp();if(curEv===id)syncSaveBtn();persistHidden()}
 $("dHide").addEventListener("click",()=>{if(!curEv)return;if(hiddenIds[curEv]){undismiss(curEv);return}const g=isGrp();dismiss(curEv);if(g)showGroup(openDay.slice(1));else closeDay()});
-async function persistSaved(){try{localStorage.setItem("t1cal-saved",JSON.stringify(saved))}catch(e){}if(savedRef){try{await savedRef.set({ids:saved})}catch(e){}}}
+async function persistSaved(){stash("t1cal-saved",saved);if(savedRef){try{await savedRef.set({ids:saved})}catch(e){}}}
 const LPMSG={match:"경기가 시작했어요!",stream:"방송이 시작했어요!",event:"이벤트가 시작했어요!",occasion:"행사가 시작했어요!",apply:"응모가 시작했어요!"};
 let lpDone={};try{lpDone=JSON.parse(localStorage.getItem("t1cal-lp")||"{}")||{}}catch(e){}
 function closeLP(){$("lp").classList.remove("open")}
@@ -488,6 +513,7 @@ $("today").addEventListener("click",()=>{const d=kst();cur={y:d.getUTCFullYear()
 let saveT=null,saving=false;
 async function saveSeen(){
   const next=Object.assign({},seen);let changed=false;for(const e of events)if(!next[e.id]){next[e.id]=1;changed=true}
+  for(const v of videos)if(!next[vKey(v)]){next[vKey(v)]=1;changed=true}
   if(!changed||saving)return;seen=next;lsSet(seen);
   if(seenRef){saving=true;try{await seenRef.set({ids:seen,at:new Date().toISOString()})}catch(e){}saving=false}
 }
@@ -499,6 +525,36 @@ function setStatus(){
   if(sessionNew.size){const b=el("button",{},"새 일정 모두 읽음");b.addEventListener("click",()=>{sessionNew.clear();saveSeen();render();setStatus()});kids.push(" · ",b)}
   $("status").replaceChildren(...kids);
 }
+let videos=[],vNew=new Set();const reVid=/^[\w-]{11}$/;
+function vKey(v){return "yt:"+v.vid}
+function relTime(iso){const t=Date.parse(iso),s=(Date.now()-t)/1000;if(s<3600)return Math.max(1,Math.floor(s/60))+"분 전";if(s<86400)return Math.floor(s/3600)+"시간 전";const d=Math.floor(s/86400);if(d<7)return d+"일 전";const k=new Date(t+9*3600e3);return (k.getUTCMonth()+1)+"."+k.getUTCDate()}
+function onVideos(arr){
+  videos=(Array.isArray(arr)?arr:[]).filter(v=>v&&typeof v.vid==="string"&&reVid.test(v.vid)&&typeof v.title==="string"&&!isNaN(Date.parse(v.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published));
+  const first=!Object.keys(seen).some(k=>k.slice(0,3)==="yt:");
+  for(const v of videos)if(!seen[vKey(v)]&&(!first||Date.now()-Date.parse(v.published)<48*3600e3))vNew.add(vKey(v));
+  renderVideos();clearTimeout(saveT);saveT=setTimeout(saveSeen,4000);
+}
+function vidShown(){return videos.filter(v=>!pf.size||(Array.isArray(v.players)&&v.players.some(p=>pf.has(p))))}
+function vidEl(v){
+  const nw=vNew.has(vKey(v)),a=el("a",{class:"vid"+(nw?" new":""),href:"https://www.youtube.com/watch?v="+v.vid,target:"_blank",rel:"noopener"});
+  const img=el("img",{alt:"",loading:"lazy",src:"https://i.ytimg.com/vi/"+v.vid+"/mqdefault.jpg"});img.addEventListener("error",()=>img.remove());
+  a.append(el("span",{class:"th"},img),el("span",{},el("span",{class:"vt"},v.title),el("span",{class:"vm"},nw?el("em",{class:"vnew"},"NEW"):null,el("span",{class:"chb"},typeof v.chName==="string"?v.chName:"YouTube"),relTime(v.published))));
+  a.addEventListener("click",()=>{if(vNew.delete(vKey(v))){renderVideos();if(openDay==="@yt")showVideos()}});return a;
+}
+function renderVideos(){
+  if(!$("ytWrap"))return;const all=vidShown(),wk=Date.now()-7*864e5,top=all.filter(v=>Date.parse(v.published)>=wk).slice(0,5);
+  $("ytWrap").hidden=!all.length;$("ytMore").textContent=all.length?"전체 "+all.length+"개 보기 ›":"";
+  $("ytList").replaceChildren(...(top.length?top.map(vidEl):[el("div",{class:"empty sm"},"이번 주에 올라온 새 영상이 없어요")]));
+}
+function showVideos(){
+  $("ov").querySelector(".sheet").classList.remove("party");
+  openDay="@yt";curEv=null;const all=vidShown();
+  $("dTitle").replaceChildren("새 영상",el("em",{},"최근 30일 · "+all.length+"개"));
+  $("ov").classList.add("open");syncSaveBtn();
+  $("dList").replaceChildren(all.length?el("div",{class:"vlist"},all.map(vidEl)):el("div",{class:"empty"},"최근 30일 동안 올라온 영상이 없어요."));
+  $("dClose").focus();
+}
+$("ytHead").addEventListener("click",showVideos);
 function onEvents(docs){
   const base=docs.map(d=>Object.assign({id:d.id},d.data())).filter(valid),y0=kst().getUTCFullYear();events=[];
   for(const e of base){if(e.recur==="yearly"){for(let y=y0-1;y<=y0+1;y++){const dt=y+e.date.slice(4);events.push(Object.assign({},e,{id:e.id+"@"+y,date:dt,endDate:undefined}))}}
@@ -519,17 +575,19 @@ matchMedia("(max-width:600px)").addEventListener("change",()=>render());
 renderFilters();render();
 (async()=>{
   seen=lsGet();
-  try{saved=JSON.parse(localStorage.getItem("t1cal-saved")||"{}")||{}}catch(e){saved={}}
-  try{hiddenIds=JSON.parse(localStorage.getItem("t1cal-hidden")||"{}")||{}}catch(e){hiddenIds={}}
-  let last="";
+  try{saved=await unstash("t1cal-saved")}catch(e){saved={}}
+  try{hiddenIds=await unstash("t1cal-hidden")}catch(e){hiddenIds={}}
+  render();
+  let last="",lastV="";
+  async function pullV(){try{const r=await fetch("data/videos.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const t=await r.text();if(t===lastV)return;lastV=t;onVideos(JSON.parse(t))}catch(e){}}
   async function pull(){
     try{const r=await fetch("data/events.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error(r.status);
       const txt=await r.text();if(txt===last)return;last=txt;const arr=JSON.parse(txt);
       onEvents((Array.isArray(arr)?arr:[]).filter(e=>e&&typeof e.id==="string").map(e=>({id:e.id,data:()=>e})));
     }catch(e){if(!loaded){loaded=true;render()}$("status").textContent="일정을 불러오지 못했어요. 잠시 후 새로고침해 주세요."}
   }
-  await pull();setInterval(pull,30*60*1000);
-  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")pull()});
+  await pull();pullV();setInterval(()=>{pull();pullV()},30*60*1000);
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){pull();pullV()}});
 })();
 })();
 </script>
