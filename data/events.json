@@ -1356,6 +1356,28 @@
   "updatedAt": "2026-12-04T03:05:00Z"
  },
  {
+  "id": "2026-12-08-1200-basecamp-cake-preorder",
+  "addedAt": "2026-12-08T10:20:00Z",
+  "cat": "apply",
+  "date": "2026-12-08",
+  "endDate": "2026-12-18",
+  "endTime": "",
+  "keyword": "T1 베이스캠프 홀케이크",
+  "links": [
+   {
+    "label": "T1 BASE CAMP 공식 X",
+    "platform": "official",
+    "url": "https://x.com/t1basecamp"
+   }
+  ],
+  "note": "사전예약하면 선수단 포토카드 5종을 준다고 해요. 한정 수량이라 소진 시 조기 마감되고, T1 BASE CAMP 공식 공지는 아직 확인되지 않았어요.",
+  "place": "T1 BASE CAMP",
+  "tentative": true,
+  "time": "12:00",
+  "title": "T1 BASE CAMP 레드벨벳 쇼콜라 홀케이크 사전예약",
+  "updatedAt": "2026-12-08T10:20:00Z"
+ },
+ {
   "id": "2026-12-09-2030-razer-faker-fan-event",
   "addedAt": "2026-11-29T05:55:00Z",
   "cat": "event",
