@@ -1,16 +1,41 @@
 [
  {
-  "id": "s-pd8QPZcY0",
-  "vid": "s-pd8QPZcY0",
-  "title": "오던 길로 왔지~ (ft. 오너&페이즈)",
+  "id": "410fFnd4ZaY",
+  "vid": "410fFnd4ZaY",
+  "title": "2년만에 돌아온 캡틴 페이커 [Raft+구스구스덕]",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-09T04:00:04Z",
-  "url": "https://www.youtube.com/watch?v=s-pd8QPZcY0",
+  "published": "2026-12-11T09:00:35Z",
+  "url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
+  "players": [
+   "페이커"
+  ]
+ },
+ {
+  "id": "wZV19BnPP94",
+  "vid": "wZV19BnPP94",
+  "title": "미안해 오너 형 (ft. 페이커&오너)",
+  "ch": "t1",
+  "chName": "T1",
+  "published": "2026-12-11T04:00:28Z",
+  "url": "https://www.youtube.com/watch?v=wZV19BnPP94",
+  "players": [
+   "오너",
+   "페이커"
+  ]
+ },
+ {
+  "id": "s-pd8QPZcY0",
+  "ch": "t1",
+  "chName": "T1",
   "players": [
    "오너",
    "페이즈"
-  ]
+  ],
+  "published": "2026-12-09T04:00:04Z",
+  "title": "오던 길로 왔지~ (ft. 오너&페이즈)",
+  "url": "https://www.youtube.com/watch?v=s-pd8QPZcY0",
+  "vid": "s-pd8QPZcY0"
  },
  {
   "id": "nWI3nocEdDg",
