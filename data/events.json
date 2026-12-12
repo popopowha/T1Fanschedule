@@ -1410,9 +1410,14 @@
     "label": "T1 SAGA: OSAKA 공식 페이지",
     "platform": "official",
     "url": "https://helloondo.com/event/t1-saga-osaka-2026/"
+   },
+   {
+    "label": "T1 SOOP 방송국 (독점 생중계)",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/t1esports"
    }
   ],
-  "note": "T1 LoL 부문 일본 첫 대형 팬미팅. 제우스·오너·페이커·페이즈·케리아 참석. 1일차에는 관객과의 스페셜 팬매치. 메인홀 13:00~18:00.",
+  "note": "T1 LoL 부문 일본 첫 대형 팬미팅. 제우스·오너·페이커·페이즈·케리아 참석. 1일차에는 관객과의 스페셜 팬매치. 메인홀 13:00~18:00. SOOP T1 공식 채널에서 독점 생중계돼요.",
   "place": "일본 인텍스 오사카",
   "players": [
    "제우스",
@@ -1423,7 +1428,7 @@
   ],
   "time": "13:00",
   "title": "T1 SAGA: OSAKA 1일차 (팬매치)",
-  "updatedAt": "2026-11-28T18:06:00Z"
+  "updatedAt": "2026-12-12T10:10:00Z"
  },
  {
   "id": "2026-12-13-t1-saga-osaka-2",
@@ -1437,9 +1442,14 @@
     "label": "T1 SAGA: OSAKA 공식 페이지",
     "platform": "official",
     "url": "https://helloondo.com/event/t1-saga-osaka-2026/"
+   },
+   {
+    "label": "T1 SOOP 방송국 (독점 생중계)",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/t1esports"
    }
   ],
-  "note": "팬미팅 2일차. 메인홀 13:00~18:00.",
+  "note": "팬미팅 2일차(믹스 매치). 메인홀 13:00~18:00. SOOP T1 공식 채널에서 독점 생중계돼요.",
   "place": "일본 인텍스 오사카",
   "players": [
    "제우스",
@@ -1450,7 +1460,7 @@
   ],
   "time": "13:00",
   "title": "T1 SAGA: OSAKA 2일차",
-  "updatedAt": "2026-11-28T18:06:00Z"
+  "updatedAt": "2026-12-12T10:10:00Z"
  },
  {
   "id": "2026-12-16-lck-awards",
