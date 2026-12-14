@@ -1,28 +1,40 @@
 [
  {
-  "id": "410fFnd4ZaY",
-  "vid": "410fFnd4ZaY",
-  "title": "2년만에 돌아온 캡틴 페이커 [Raft+구스구스덕]",
+  "id": "ExC-vT24XI4",
+  "vid": "ExC-vT24XI4",
+  "title": "그림에 재능 있다 생각했는데(ft. 페이즈)",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-11T09:00:35Z",
-  "url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
+  "published": "2026-12-14T04:00:09Z",
+  "url": "https://www.youtube.com/watch?v=ExC-vT24XI4",
   "players": [
-   "페이커"
+   "페이즈"
   ]
  },
  {
-  "id": "wZV19BnPP94",
-  "vid": "wZV19BnPP94",
-  "title": "미안해 오너 형 (ft. 페이커&오너)",
+  "id": "410fFnd4ZaY",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-11T04:00:28Z",
-  "url": "https://www.youtube.com/watch?v=wZV19BnPP94",
+  "players": [
+   "페이커"
+  ],
+  "published": "2026-12-11T09:00:35Z",
+  "title": "2년만에 돌아온 캡틴 페이커 [Raft+구스구스덕]",
+  "url": "https://www.youtube.com/watch?v=410fFnd4ZaY",
+  "vid": "410fFnd4ZaY"
+ },
+ {
+  "id": "wZV19BnPP94",
+  "ch": "t1",
+  "chName": "T1",
   "players": [
    "오너",
    "페이커"
-  ]
+  ],
+  "published": "2026-12-11T04:00:28Z",
+  "title": "미안해 오너 형 (ft. 페이커&오너)",
+  "url": "https://www.youtube.com/watch?v=wZV19BnPP94",
+  "vid": "wZV19BnPP94"
  },
  {
   "id": "s-pd8QPZcY0",
