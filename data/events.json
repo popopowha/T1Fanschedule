@@ -1470,6 +1470,11 @@
   "keyword": "LCK 어워드",
   "links": [
    {
+    "label": "시상식 결과 기사 (이투데이)",
+    "platform": "official",
+    "url": "https://www.etoday.co.kr/news/view/2661892"
+   },
+   {
     "label": "치지직에서 LCK 찾기",
     "platform": "CHZZK",
     "url": "https://chzzk.naver.com/search?query=LCK"
@@ -1480,12 +1485,14 @@
     "url": "https://www.sooplive.co.kr/search?szLocation=total_search&szSearchType=total&szKeyword=LCK"
    }
   ],
-  "note": "올해의 선수·포지션별 수상자 발표. 시상식은 오후 7시, 생중계는 오후 6시 40분부터 시작돼요. T1 참석 선수는 아직 공식 발표 전이에요.",
+  "note": "케리아가 6년 연속 올해의 서포터상을, 제우스·페이즈·케리아가 올 LCK 퍼스트 팀을 받았어요. T1은 팬 투표로 뽑는 업비트 올타임 하이 팀 어워드를 수상했고 케리아가 대표로 받았어요.",
   "place": "치지직 롤파크",
-  "players": [],
+  "players": [
+   "케리아"
+  ],
   "time": "19:00",
   "title": "2026 LCK 어워드",
-  "updatedAt": "2026-12-15T10:00:00Z"
+  "updatedAt": "2026-12-17T01:00:00Z"
  },
  {
   "id": "2026-12-22-steelseries-fanmeeting",
