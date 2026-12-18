@@ -1,25 +1,45 @@
 [
  {
-  "id": "_2lYP-Za4b4",
-  "vid": "_2lYP-Za4b4",
-  "title": "대표에서 알바로... 운타라&윤두준의 일일 알바!",
+  "id": "AMLfS-JaWPo",
+  "vid": "AMLfS-JaWPo",
+  "title": "스페인 생존(?)기 │EP. 1",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-17T09:00:16Z",
-  "url": "https://www.youtube.com/watch?v=_2lYP-Za4b4",
+  "published": "2026-12-18T09:00:16Z",
+  "url": "https://www.youtube.com/watch?v=AMLfS-JaWPo",
   "players": []
  },
  {
-  "id": "ExC-vT24XI4",
-  "vid": "ExC-vT24XI4",
-  "title": "그림에 재능 있다 생각했는데(ft. 페이즈)",
+  "id": "XEzNNEheKUg",
+  "vid": "XEzNNEheKUg",
+  "title": "감쪽같은데 이거? (ft. 메챠 카멜레온)",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-14T04:00:09Z",
-  "url": "https://www.youtube.com/watch?v=ExC-vT24XI4",
+  "published": "2026-12-18T07:00:16Z",
+  "url": "https://www.youtube.com/watch?v=XEzNNEheKUg",
+  "players": []
+ },
+ {
+  "id": "_2lYP-Za4b4",
+  "ch": "t1",
+  "chName": "T1",
+  "players": [],
+  "published": "2026-12-17T09:00:16Z",
+  "title": "대표에서 알바로... 운타라&윤두준의 일일 알바!",
+  "url": "https://www.youtube.com/watch?v=_2lYP-Za4b4",
+  "vid": "_2lYP-Za4b4"
+ },
+ {
+  "id": "ExC-vT24XI4",
+  "ch": "t1",
+  "chName": "T1",
   "players": [
    "페이즈"
-  ]
+  ],
+  "published": "2026-12-14T04:00:09Z",
+  "title": "그림에 재능 있다 생각했는데(ft. 페이즈)",
+  "url": "https://www.youtube.com/watch?v=ExC-vT24XI4",
+  "vid": "ExC-vT24XI4"
  },
  {
   "id": "410fFnd4ZaY",
