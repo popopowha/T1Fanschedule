@@ -1957,5 +1957,329 @@
   "time": "",
   "title": "T1 중국 투어 '万心同频' 난징",
   "updatedAt": "2026-11-29T09:55:00Z"
+ },
+ {
+  "id": "2026-12-09-1930-keria-stream",
+  "title": "케리아 개인 방송",
+  "date": "2026-12-09",
+  "time": "19:30",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "케리아"
+  ],
+  "keyword": "T1 케리아",
+  "links": [
+   {
+    "label": "케리아 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/fbalstjr1234"
+   },
+   {
+    "label": "방송 시간 변경 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2130605050926092481"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "처음 공지는 20시 30분이었는데 19시 30분으로 앞당겨졌어요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-10-2130-keria-stream",
+  "title": "케리아 개인 방송",
+  "date": "2026-12-10",
+  "time": "21:30",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "케리아"
+  ],
+  "keyword": "T1 케리아",
+  "links": [
+   {
+    "label": "케리아 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/fbalstjr1234"
+   },
+   {
+    "label": "케리아 SOOP 방송국 공지",
+    "platform": "official",
+    "url": "https://www.sooplive.com/station/fbalstjr1234/board"
+   }
+  ],
+  "note": "케리아 SOOP 방송국 공지로 안내된 방송이에요(t1.fan 일정에는 없어요). 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-15-1700-oner-stream",
+  "title": "오너 개인 방송",
+  "date": "2026-12-15",
+  "time": "17:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "오너"
+  ],
+  "keyword": "T1 오너",
+  "links": [
+   {
+    "label": "오너 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/ansguswns519"
+   },
+   {
+    "label": "방송 추가 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2132656894896480747"
+   },
+   {
+    "label": "오너 SOOP 방송국 공지",
+    "platform": "official",
+    "url": "https://www.sooplive.com/station/ansguswns519/board"
+   }
+  ],
+  "note": "페이즈와 같은 시간에 추가된 방송. 기술 문제로 시작이 늦어졌어요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-18-1200-oner-stream",
+  "title": "오너 개인 방송",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "오너"
+  ],
+  "keyword": "T1 오너",
+  "links": [
+   {
+    "label": "오너 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/ansguswns519"
+   },
+   {
+    "label": "오너 SOOP 방송국 공지",
+    "platform": "official",
+    "url": "https://www.sooplive.com/station/ansguswns519/board"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "원래 오전 11시에서 낮 12시로 시간이 바뀌었어요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-18-1200-keria-stream",
+  "title": "케리아 개인 방송",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "케리아"
+  ],
+  "keyword": "T1 케리아",
+  "links": [
+   {
+    "label": "케리아 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/fbalstjr1234"
+   },
+   {
+    "label": "T1 12월 스트리밍 일정 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2133457221069771233"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-19-1230-keria-stream",
+  "title": "케리아 개인 방송",
+  "date": "2026-12-19",
+  "time": "12:30",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "케리아"
+  ],
+  "keyword": "T1 케리아",
+  "links": [
+   {
+    "label": "케리아 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/fbalstjr1234"
+   },
+   {
+    "label": "케리아 SOOP 방송국 공지",
+    "platform": "official",
+    "url": "https://www.sooplive.com/station/fbalstjr1234/board"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "원래 낮 12시에서 12시 30분으로 바뀌었어요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2026-12-19-2230-keria-stream",
+  "title": "케리아 개인 방송",
+  "date": "2026-12-19",
+  "time": "22:30",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "케리아"
+  ],
+  "keyword": "T1 케리아",
+  "links": [
+   {
+    "label": "케리아 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/fbalstjr1234"
+   },
+   {
+    "label": "방송 취소 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2134212154635301089"
+   }
+  ],
+  "note": "T1 공지로 취소된 방송이에요.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z",
+  "cancelled": true
+ },
+ {
+  "id": "2026-12-21-1200-oner-stream",
+  "title": "오너 개인 방송",
+  "date": "2026-12-21",
+  "time": "12:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "오너"
+  ],
+  "keyword": "T1 오너",
+  "links": [
+   {
+    "label": "오너 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/ansguswns519"
+   },
+   {
+    "label": "방송 추가 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2134566977696137612"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "12/20에 추가 공지된 방송이에요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2027-01-27-zeus-bday-cafe-doublel",
+  "title": "제우스 생일카페 'Cafe 0131: For Zeus'",
+  "date": "2027-01-27",
+  "endDate": "2027-01-31",
+  "time": "11:00",
+  "endTime": "22:00",
+  "cat": "occasion",
+  "place": "언더스탠드에비뉴 (서울 성동구 왕십리로 63)",
+  "players": [
+   "제우스"
+  ],
+  "keyword": "제우스 생일카페 Cafe 0131",
+  "links": [
+   {
+    "label": "Double L 공식 페이지",
+    "platform": "official",
+    "url": "https://www.doublel.gg/"
+   },
+   {
+    "label": "생일카페 모음 (X)",
+    "platform": "official",
+    "url": "https://x.com/thn5z/status/2134246583978119637"
+   }
+  ],
+  "note": "이스포츠 에이전시 Double L(더블엘)이 여는 제우스 생일카페예요. 1/27~1/31 5일간 매일 11:00~22:00.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2027-01-30-zeus-bday-cafe-sweet-thunder",
+  "title": "제우스 생일카페 'Zeus Sweet Thunder'",
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "time": "",
+  "cat": "event",
+  "unofficial": true,
+  "place": "카페333 (서울 마포구 와우산로29라길 12)",
+  "players": [
+   "제우스"
+  ],
+  "keyword": "Zeus Sweet Thunder",
+  "links": [
+   {
+    "label": "생일카페 공지 (X @All_For_Zeus)",
+    "platform": "official",
+    "url": "https://x.com/All_For_Zeus/status/2131198147124936928"
+   }
+  ],
+  "note": "팬 계정 ALL FOR WOOJE가 여는 생일카페(2일간). 운영 시간·특전은 추후 공지 예정이에요.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
+ },
+ {
+  "id": "2027-01-30-zeus-bday-cafe-woo-culinary",
+  "title": "제우스 생일·데뷔 기념 카페 'WOO CULINARY CLASS'",
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "time": "",
+  "cat": "event",
+  "unofficial": true,
+  "place": "카페티노 (서울 마포구 신촌로2안길 35 1층)",
+  "players": [
+   "제우스"
+  ],
+  "keyword": "WOO CULINARY CLASS 제우스",
+  "links": [
+   {
+    "label": "생일카페 공지 (X @2027zeusbday)",
+    "platform": "official",
+    "url": "https://x.com/2027zeusbday/status/2134214712678404288"
+   }
+  ],
+  "note": "팬이 여는 제우스 생일·데뷔 기념 카페(2일간). 운영 시간·특전은 X 공지를 확인해 주세요.",
+  "addedAt": "2026-12-20T13:15:00Z",
+  "updatedAt": "2026-12-20T13:15:00Z"
  }
 ]
