@@ -1463,6 +1463,33 @@
   "updatedAt": "2026-12-12T10:10:00Z"
  },
  {
+  "id": "2026-12-15-1700-peyz-stream",
+  "title": "페이즈 개인 방송",
+  "date": "2026-12-15",
+  "time": "17:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "페이즈"
+  ],
+  "keyword": "T1 페이즈",
+  "links": [
+   {
+    "label": "페이즈 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/rlantnghks"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "addedAt": "2026-12-20T11:05:00Z",
+  "updatedAt": "2026-12-20T11:05:00Z"
+ },
+ {
   "id": "2026-12-16-lck-awards",
   "addedAt": "2026-11-28T17:52:00Z",
   "cat": "occasion",
@@ -1493,6 +1520,33 @@
   "time": "19:00",
   "title": "2026 LCK 어워드",
   "updatedAt": "2026-12-17T01:00:00Z"
+ },
+ {
+  "id": "2026-12-18-1200-peyz-stream",
+  "title": "페이즈 개인 방송",
+  "date": "2026-12-18",
+  "time": "12:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "페이즈"
+  ],
+  "keyword": "T1 페이즈",
+  "links": [
+   {
+    "label": "페이즈 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/rlantnghks"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "원래 오전 11시에서 낮 12시로 시간이 바뀌었어요.",
+  "addedAt": "2026-12-20T11:05:00Z",
+  "updatedAt": "2026-12-20T11:05:00Z"
  },
  {
   "id": "2026-12-18-2300-faker-stream",
@@ -1603,6 +1657,33 @@
   "updatedAt": "2026-12-20T10:30:00Z"
  },
  {
+  "id": "2026-12-20-1500-peyz-stream",
+  "title": "페이즈 개인 방송",
+  "date": "2026-12-20",
+  "time": "15:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "페이즈"
+  ],
+  "keyword": "T1 페이즈",
+  "links": [
+   {
+    "label": "페이즈 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/rlantnghks"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "집에서 짧게 진행한 모바일 방송이에요(오후 3시쯤 시작).",
+  "addedAt": "2026-12-20T11:05:00Z",
+  "updatedAt": "2026-12-20T11:05:00Z"
+ },
+ {
   "id": "2026-12-22-steelseries-fanmeeting",
   "addedAt": "2026-11-29T06:05:00Z",
   "cat": "event",
@@ -1626,6 +1707,34 @@
   "time": "",
   "title": "스틸시리즈 2026 T1 팬미팅",
   "updatedAt": "2026-12-01T02:00:00Z"
+ },
+ {
+  "id": "2026-12-22-2200-peyz-stream",
+  "title": "페이즈 개인 방송",
+  "date": "2026-12-22",
+  "time": "22:00",
+  "cat": "stream",
+  "place": "SOOP",
+  "players": [
+   "페이즈"
+  ],
+  "keyword": "T1 페이즈",
+  "links": [
+   {
+    "label": "페이즈 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/rlantnghks"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "AMA(질문 답변) 방송이에요. T1 공식 일정(t1.fan)에서는 아직 확인하지 못했어요.",
+  "addedAt": "2026-12-20T11:05:00Z",
+  "updatedAt": "2026-12-20T11:05:00Z",
+  "tentative": true
  },
  {
   "id": "2026-12-26-1300-faker-stream",
