@@ -1990,6 +1990,31 @@
   "updatedAt": "2026-12-01T02:00:00Z"
  },
  {
+  "id": "2026-12-22-1200-oner-bday-cafe-oner-awards",
+  "addedAt": "2026-12-21T13:05:00Z",
+  "cat": "occasion",
+  "date": "2026-12-22",
+  "endDate": "2026-12-24",
+  "endTime": "20:00",
+  "keyword": "Oner Awards 오너 생일카페",
+  "links": [
+   {
+    "label": "생일카페 공지 (X @theonerawards)",
+    "platform": "official",
+    "url": "https://x.com/theonerawards/status/2130503795767668994"
+   }
+  ],
+  "note": "팬이 여는 오너 생일카페예요. 12/22~12/24 3일간 매일 12:00~20:00, 특전은 1인 1개 한정 수량이에요.",
+  "place": "티원카페 & 아레나 (서울 강남구 선릉로115길 4, 1층)",
+  "players": [
+   "오너"
+  ],
+  "time": "12:00",
+  "title": "오너 생일카페 'Oner Awards'",
+  "unofficial": true,
+  "updatedAt": "2026-12-21T13:05:00Z"
+ },
+ {
   "id": "2026-12-22-2200-peyz-stream",
   "addedAt": "2026-12-20T11:05:00Z",
   "cat": "stream",
@@ -2002,20 +2027,56 @@
     "url": "https://www.sooplive.co.kr/station/rlantnghks"
    },
    {
+    "label": "방송 추가 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2134521681993515365"
+   },
+   {
     "label": "T1 공식 일정 (t1.fan)",
     "platform": "official",
     "url": "https://t1.fan/schedule/2026/12"
    }
   ],
-  "note": "AMA(질문 답변) 방송이에요. T1 공식 일정(t1.fan)에서는 아직 확인하지 못했어요.",
+  "note": "AMA(질문 답변) 방송이에요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
   "place": "SOOP",
   "players": [
    "페이즈"
   ],
-  "tentative": true,
   "time": "22:00",
   "title": "페이즈 개인 방송",
-  "updatedAt": "2026-12-20T11:05:00Z"
+  "updatedAt": "2026-12-21T13:05:00Z"
+ },
+ {
+  "id": "2026-12-24-2200-oner-stream",
+  "addedAt": "2026-12-21T13:05:00Z",
+  "cat": "stream",
+  "date": "2026-12-24",
+  "keyword": "T1 오너",
+  "links": [
+   {
+    "label": "오너 SOOP 방송국",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/ansguswns519"
+   },
+   {
+    "label": "방송 추가 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2134959570095157317"
+   },
+   {
+    "label": "T1 공식 일정 (t1.fan)",
+    "platform": "official",
+    "url": "https://t1.fan/schedule/2026/12"
+   }
+  ],
+  "note": "12/21에 추가 공지된 오너 생일 당일 방송이에요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "place": "SOOP",
+  "players": [
+   "오너"
+  ],
+  "time": "22:00",
+  "title": "오너 개인 방송",
+  "updatedAt": "2026-12-21T13:05:00Z"
  },
  {
   "id": "2026-12-26-1300-faker-stream",
