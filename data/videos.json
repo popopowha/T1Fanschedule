@@ -1,5 +1,27 @@
 [
  {
+  "id": "yF21bfC0cq0",
+  "ch": "t1",
+  "chName": "T1",
+  "players": [],
+  "published": "2026-12-22T09:00:30Z",
+  "title": "T1 미공개ZIP│협곡밖T1이이렇게귀엽습니다",
+  "url": "https://www.youtube.com/watch?v=yF21bfC0cq0",
+  "vid": "yF21bfC0cq0"
+ },
+ {
+  "id": "1-tg2HkvLnM",
+  "ch": "t1",
+  "chName": "T1",
+  "players": [
+   "페이커"
+  ],
+  "published": "2026-12-22T04:00:27Z",
+  "title": "나 고수일지도?(ft. 페이커)",
+  "url": "https://www.youtube.com/watch?v=1-tg2HkvLnM",
+  "vid": "1-tg2HkvLnM"
+ },
+ {
   "id": "qood37NcTBI",
   "ch": "t1",
   "chName": "T1",
@@ -246,17 +268,5 @@
   "title": "Welcome Back Home, Zeus",
   "url": "https://www.youtube.com/watch?v=gfVF1LRvluY",
   "vid": "gfVF1LRvluY"
- },
- {
-  "id": "AdBgUm18rNs",
-  "ch": "faker",
-  "chName": "T1 Faker",
-  "players": [
-   "페이커"
-  ],
-  "published": "2026-11-22T05:00:18Z",
-  "title": "아레나에 T1 3인방 등장",
-  "url": "https://www.youtube.com/watch?v=AdBgUm18rNs",
-  "vid": "AdBgUm18rNs"
  }
 ]
