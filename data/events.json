@@ -2047,6 +2047,31 @@
   "updatedAt": "2026-12-21T13:05:00Z"
  },
  {
+  "id": "2026-12-23-1300-oner-bday-t1-basecamp",
+  "addedAt": "2026-12-23T12:40:00Z",
+  "cancelled": false,
+  "cat": "occasion",
+  "date": "2026-12-23",
+  "endDate": "",
+  "endTime": "",
+  "keyword": "T1 BASE CAMP 오너 생일",
+  "links": [
+   {
+    "label": "T1 BASE CAMP 이벤트 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/t1basecamp/status/2135321574920347771"
+   }
+  ],
+  "note": "오너 생일 기념으로 T1 BASE CAMP 전 지점에서 'ONER SET' 주문 시 생일 포토카드(1종)를 증정해요. 12월 23일 13시부터 소진 시 마감이에요.",
+  "place": "T1 BASE CAMP 강남점 / 부산점 / 홍대점 PC CAFE",
+  "players": [
+   "오너"
+  ],
+  "time": "13:00",
+  "title": "T1 BASE CAMP 오너 생일 이벤트",
+  "updatedAt": "2026-12-23T12:40:00Z"
+ },
+ {
   "id": "2026-12-24-2200-oner-stream",
   "addedAt": "2026-12-21T13:05:00Z",
   "cat": "stream",
@@ -2064,19 +2089,24 @@
     "url": "https://x.com/T1LoL/status/2134959570095157317"
    },
    {
+    "label": "방송 시간 변경 공지 (X)",
+    "platform": "official",
+    "url": "https://x.com/T1LoL/status/2135654147076558856"
+   },
+   {
     "label": "T1 공식 일정 (t1.fan)",
     "platform": "official",
     "url": "https://t1.fan/schedule/2026/12"
    }
   ],
-  "note": "12/21에 추가 공지된 오너 생일 당일 방송이에요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
+  "note": "오너 생일 당일 방송이에요. 원래 22시에서 19시 30분으로 바뀌었어요. 종료 시간 미발표라 시작 후 약 3시간 동안 방송중으로 표시.",
   "place": "SOOP",
   "players": [
    "오너"
   ],
-  "time": "22:00",
+  "time": "19:30",
   "title": "오너 개인 방송",
-  "updatedAt": "2026-12-21T13:05:00Z"
+  "updatedAt": "2026-12-23T12:40:00Z"
  },
  {
   "id": "2026-12-26-1300-faker-stream",
