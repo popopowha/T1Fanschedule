@@ -1,13 +1,35 @@
 [
  {
-  "id": "ghzP87YzCL8",
-  "vid": "ghzP87YzCL8",
-  "title": "2026년도 수고 많으셨습니다 | 2026 LCK 어워즈",
+  "id": "KFcFPsHnMTA",
+  "vid": "KFcFPsHnMTA",
+  "title": "환장의 트리오 [봄나나나+배그]",
   "ch": "t1",
   "chName": "T1",
-  "published": "2026-12-23T10:00:32Z",
-  "url": "https://www.youtube.com/watch?v=ghzP87YzCL8",
+  "published": "2026-12-24T09:00:32Z",
+  "url": "https://www.youtube.com/watch?v=KFcFPsHnMTA",
   "players": []
+ },
+ {
+  "id": "K5FrIUScq_U",
+  "vid": "K5FrIUScq_U",
+  "title": "나한테 왜 이래!(ft. 오너)",
+  "ch": "t1",
+  "chName": "T1",
+  "published": "2026-12-24T04:00:38Z",
+  "url": "https://www.youtube.com/watch?v=K5FrIUScq_U",
+  "players": [
+   "오너"
+  ]
+ },
+ {
+  "id": "ghzP87YzCL8",
+  "ch": "t1",
+  "chName": "T1",
+  "players": [],
+  "published": "2026-12-23T10:00:32Z",
+  "title": "2026년도 수고 많으셨습니다 | 2026 LCK 어워즈",
+  "url": "https://www.youtube.com/watch?v=ghzP87YzCL8",
+  "vid": "ghzP87YzCL8"
  },
  {
   "id": "yF21bfC0cq0",
