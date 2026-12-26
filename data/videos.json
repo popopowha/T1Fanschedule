@@ -1,5 +1,27 @@
 [
  {
+  "id": "fTFwPoPHEg8",
+  "vid": "fTFwPoPHEg8",
+  "title": "Intelligent Eye-wear? I wear",
+  "ch": "faker",
+  "chName": "T1 Faker",
+  "published": "2026-12-26T09:00:23Z",
+  "url": "https://www.youtube.com/watch?v=fTFwPoPHEg8",
+  "players": [
+   "페이커"
+  ]
+ },
+ {
+  "id": "ke_TdsK5ZmU",
+  "vid": "ke_TdsK5ZmU",
+  "title": "스페인 생존(?)기 │EP. 3",
+  "ch": "t1",
+  "chName": "T1",
+  "published": "2026-12-26T05:00:24Z",
+  "url": "https://www.youtube.com/watch?v=ke_TdsK5ZmU",
+  "players": []
+ },
+ {
   "id": "139mENDg1l4",
   "vid": "139mENDg1l4",
   "title": "스페인 생존(?)기 │EP. 2",
