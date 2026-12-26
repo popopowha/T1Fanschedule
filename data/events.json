@@ -1458,6 +1458,31 @@
   "updatedAt": "2026-12-20T13:15:00Z"
  },
  {
+  "id": "2026-12-12-t1-saga-osaka",
+  "addedAt": "2026-12-26T09:58:00Z",
+  "cat": "event",
+  "date": "2026-12-12",
+  "endDate": "2026-12-13",
+  "keyword": "T1 SAGA OSAKA",
+  "links": [
+   {
+    "label": "SOOP 단독 생중계 기사 (Inven Global)",
+    "platform": "official",
+    "url": "https://www.invenglobal.com/articles/29787/soop-to-exclusively-broadcast-t1s-osaka-fan-meeting-live"
+   },
+   {
+    "label": "T1 SOOP",
+    "platform": "SOOP",
+    "url": "https://www.sooplive.co.kr/station/t1esports"
+   }
+  ],
+  "note": "2027 시즌 T1 선수단이 모두 참석하는 오사카 팬미팅이에요. 이틀 모두 SOOP T1 공식 채널에서 단독 생중계돼요.",
+  "place": "INTEX Osaka (일본 오사카)",
+  "time": "",
+  "title": "T1 SAGA: OSAKA",
+  "updatedAt": "2026-12-26T09:58:00Z"
+ },
+ {
   "id": "2026-12-12-t1-saga-osaka-1",
   "addedAt": "2026-11-28T17:52:00Z",
   "cat": "event",
