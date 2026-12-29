@@ -2443,6 +2443,32 @@
   "updatedAt": "2026-12-20T13:15:00Z"
  },
  {
+  "id": "2027-01-30-zeus-bday-cafe-nita",
+  "addedAt": "2026-12-29T03:55:00Z",
+  "cancelled": false,
+  "cat": "occasion",
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "endTime": "",
+  "keyword": "우제네 동물 유치원",
+  "links": [
+   {
+    "label": "생일카페 공지 (X @birth_wooje)",
+    "platform": "official",
+    "url": "https://x.com/birth_wooje/status/2137536528016703700"
+   }
+  ],
+  "note": "팬 계정 '우제네 동물 유치원!'이 여는 생일카페(2일간). 주소·운영 시간·특전은 추후 공지 예정이에요.",
+  "place": "카페 니타",
+  "players": [
+   "제우스"
+  ],
+  "time": "",
+  "title": "제우스 생일카페 '우제네 동물 유치원'",
+  "unofficial": true,
+  "updatedAt": "2026-12-29T03:55:00Z"
+ },
+ {
   "id": "2027-01-30-zeus-bday-cafe-sweet-thunder",
   "addedAt": "2026-12-20T13:15:00Z",
   "cat": "occasion",
