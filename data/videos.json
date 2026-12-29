@@ -1,13 +1,13 @@
 [
  {
   "id": "z3AqUxGwmBE",
-  "vid": "z3AqUxGwmBE",
-  "title": "2027년도 셔터 올립니다.",
   "ch": "t1",
   "chName": "T1",
+  "players": [],
   "published": "2026-12-28T01:00:26Z",
+  "title": "2027년도 셔터 올립니다.",
   "url": "https://www.youtube.com/watch?v=z3AqUxGwmBE",
-  "players": []
+  "vid": "z3AqUxGwmBE"
  },
  {
   "id": "fTFwPoPHEg8",
@@ -306,17 +306,5 @@
   "title": "우스가 왔스",
   "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
   "vid": "8aZLkgHa61M"
- },
- {
-  "id": "HgwGZ9JClRg",
-  "ch": "faker",
-  "chName": "T1 Faker",
-  "players": [
-   "페이커"
-  ],
-  "published": "2026-11-29T05:30:13Z",
-  "title": "'울 밑 뱅 밑 페' 가 실존하는 게임",
-  "url": "https://www.youtube.com/watch?v=HgwGZ9JClRg",
-  "vid": "HgwGZ9JClRg"
  }
 ]
