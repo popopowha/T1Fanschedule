@@ -1,5 +1,29 @@
 [
  {
+  "id": "8Gb-RWpCvps",
+  "vid": "8Gb-RWpCvps",
+  "title": "페이커식 인텔리전트 아이웨어 활용법",
+  "ch": "faker",
+  "chName": "T1 Faker",
+  "published": "2026-12-29T10:00:37Z",
+  "url": "https://www.youtube.com/watch?v=8Gb-RWpCvps",
+  "players": [
+   "페이커"
+  ]
+ },
+ {
+  "id": "5W8HNK8OSfo",
+  "vid": "5W8HNK8OSfo",
+  "title": "실시간 통역을 통째로 외우는 암기혁",
+  "ch": "faker",
+  "chName": "T1 Faker",
+  "published": "2026-12-29T10:00:34Z",
+  "url": "https://www.youtube.com/watch?v=5W8HNK8OSfo",
+  "players": [
+   "페이커"
+  ]
+ },
+ {
   "id": "z3AqUxGwmBE",
   "ch": "t1",
   "chName": "T1",
