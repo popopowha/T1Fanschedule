@@ -2371,9 +2371,14 @@
     "label": "T1 공식 웨이보 공지",
     "platform": "official",
     "url": "https://weibo.com/5870071346/Rtitv6lDB"
+   },
+   {
+    "label": "중국 투어 일정 기사 (esports.net)",
+    "platform": "official",
+    "url": "https://www.esports.net/news/gaming/t1-to-face-rebuilt-weibo-gaming-in-nanjing-in-a-rematch-of-the-worlds-2023-final/"
    }
   ],
-  "note": "T1 공식 웨이보가 발표한 2027 중국 투어 첫 번째 도시. 세부 시간·티켓 일정은 추후 발표.",
+  "note": "1월 2일 중국 레전드 선수·스트리머 팀(957, Karsa, Misaya, Lwx, Fzzf)과 표현경기를 하고, 1월 3일에는 사인회가 열려요. 시작 시간은 아직 발표되지 않았어요.",
   "place": "중국 칭다오 둥팡잉두 영화산업단지(青岛东方影都)",
   "players": [
    "제우스",
@@ -2384,7 +2389,7 @@
   ],
   "time": "",
   "title": "T1 중국 투어 '万心同频' 칭다오",
-  "updatedAt": "2026-11-29T09:55:00Z"
+  "updatedAt": "2026-12-30T19:05:00Z"
  },
  {
   "id": "2027-01-09-t1-china-tour-nanjing",
@@ -2398,9 +2403,14 @@
     "label": "T1 공식 웨이보 공지",
     "platform": "official",
     "url": "https://weibo.com/5870071346/Rtitv6lDB"
+   },
+   {
+    "label": "중국 투어 일정 기사 (esports.net)",
+    "platform": "official",
+    "url": "https://www.esports.net/news/gaming/t1-to-face-rebuilt-weibo-gaming-in-nanjing-in-a-rematch-of-the-worlds-2023-final/"
    }
   ],
-  "note": "T1 공식 웨이보가 발표한 2027 중국 투어 두 번째 도시. 세부 시간·티켓 일정은 추후 발표.",
+  "note": "1월 9일 팬 미트앤그리트, 1월 10일 웨이보 게이밍(WBG)과의 쇼매치와 사인회가 열려요. 시작 시간은 아직 발표되지 않았어요.",
   "place": "중국 난징 멍즈란 청아오 체육공원 체육관(梦之蓝青奥体育公园体育馆)",
   "players": [
    "제우스",
@@ -2411,7 +2421,7 @@
   ],
   "time": "",
   "title": "T1 중국 투어 '万心同频' 난징",
-  "updatedAt": "2026-11-29T09:55:00Z"
+  "updatedAt": "2026-12-30T19:05:00Z"
  },
  {
   "id": "2027-01-27-zeus-bday-cafe-doublel",
