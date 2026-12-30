@@ -1,27 +1,27 @@
 [
  {
   "id": "8Gb-RWpCvps",
-  "vid": "8Gb-RWpCvps",
-  "title": "페이커식 인텔리전트 아이웨어 활용법",
   "ch": "faker",
   "chName": "T1 Faker",
-  "published": "2026-12-29T10:00:37Z",
-  "url": "https://www.youtube.com/watch?v=8Gb-RWpCvps",
   "players": [
    "페이커"
-  ]
+  ],
+  "published": "2026-12-29T10:00:37Z",
+  "title": "페이커식 인텔리전트 아이웨어 활용법",
+  "url": "https://www.youtube.com/watch?v=8Gb-RWpCvps",
+  "vid": "8Gb-RWpCvps"
  },
  {
   "id": "5W8HNK8OSfo",
-  "vid": "5W8HNK8OSfo",
-  "title": "실시간 통역을 통째로 외우는 암기혁",
   "ch": "faker",
   "chName": "T1 Faker",
-  "published": "2026-12-29T10:00:34Z",
-  "url": "https://www.youtube.com/watch?v=5W8HNK8OSfo",
   "players": [
    "페이커"
-  ]
+  ],
+  "published": "2026-12-29T10:00:34Z",
+  "title": "실시간 통역을 통째로 외우는 암기혁",
+  "url": "https://www.youtube.com/watch?v=5W8HNK8OSfo",
+  "vid": "5W8HNK8OSfo"
  },
  {
   "id": "z3AqUxGwmBE",
@@ -320,15 +320,5 @@
   "title": "토스트 없는 토스트 먹방 (ft. 오너)",
   "url": "https://www.youtube.com/watch?v=oYP8U9ZG0C4",
   "vid": "oYP8U9ZG0C4"
- },
- {
-  "id": "8aZLkgHa61M",
-  "ch": "t1",
-  "chName": "T1",
-  "players": [],
-  "published": "2026-11-30T09:00:35Z",
-  "title": "우스가 왔스",
-  "url": "https://www.youtube.com/watch?v=8aZLkgHa61M",
-  "vid": "8aZLkgHa61M"
  }
 ]
