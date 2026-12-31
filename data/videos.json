@@ -1,5 +1,15 @@
 [
  {
+  "id": "7O-H-jmZIWc",
+  "vid": "7O-H-jmZIWc",
+  "title": "항상 응원해주시는 여러분, 감사드립니다. | 2026 하이원 e스포츠 어워즈",
+  "ch": "t1",
+  "chName": "T1",
+  "published": "2026-12-31T04:00:17Z",
+  "url": "https://www.youtube.com/watch?v=7O-H-jmZIWc",
+  "players": []
+ },
+ {
   "id": "8Gb-RWpCvps",
   "ch": "faker",
   "chName": "T1 Faker",
@@ -308,17 +318,5 @@
   "title": "소식좌 도련님",
   "url": "https://www.youtube.com/watch?v=rpbU2OkSjN8",
   "vid": "rpbU2OkSjN8"
- },
- {
-  "id": "oYP8U9ZG0C4",
-  "ch": "t1",
-  "chName": "T1",
-  "players": [
-   "오너"
-  ],
-  "published": "2026-12-01T04:00:12Z",
-  "title": "토스트 없는 토스트 먹방 (ft. 오너)",
-  "url": "https://www.youtube.com/watch?v=oYP8U9ZG0C4",
-  "vid": "oYP8U9ZG0C4"
  }
 ]
