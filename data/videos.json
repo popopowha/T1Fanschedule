@@ -1,5 +1,15 @@
 [
  {
+  "id": "TgvPx9K6QSU",
+  "vid": "TgvPx9K6QSU",
+  "title": "페선생님과 티쪽이들 [빅 워크]",
+  "ch": "t1",
+  "chName": "T1",
+  "published": "2027-01-02T05:00:09Z",
+  "url": "https://www.youtube.com/watch?v=TgvPx9K6QSU",
+  "players": []
+ },
+ {
   "id": "bfb9IIRwP9A",
   "vid": "bfb9IIRwP9A",
   "title": "2027 Greetings | Main Title",
@@ -296,17 +306,5 @@
   "title": "제우스의 T1 사옥 정착기",
   "url": "https://www.youtube.com/watch?v=NsNrkN_SqMY",
   "vid": "NsNrkN_SqMY"
- },
- {
-  "id": "YHHzLYWUFTA",
-  "ch": "t1",
-  "chName": "T1",
-  "players": [
-   "페이즈"
-  ],
-  "published": "2026-12-03T09:00:10Z",
-  "title": "수환아 괜찮아? 형은 괜찮아?",
-  "url": "https://www.youtube.com/watch?v=YHHzLYWUFTA",
-  "vid": "YHHzLYWUFTA"
  }
 ]
