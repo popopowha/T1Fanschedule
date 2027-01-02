@@ -2376,9 +2376,14 @@
     "label": "중국 투어 일정 기사 (esports.net)",
     "platform": "official",
     "url": "https://www.esports.net/news/gaming/t1-to-face-rebuilt-weibo-gaming-in-nanjing-in-a-rematch-of-the-worlds-2023-final/"
+   },
+   {
+    "label": "칭다오 일정 기사 (QTV, 중국어)",
+    "platform": "official",
+    "url": "https://www.qtv.com.cn/qingdao/system/2026/12/24/016194978.shtml"
    }
   ],
-  "note": "1월 2일 중국 레전드 선수·스트리머 팀(957, Karsa, Misaya, Lwx, Fzzf)과 표현경기를 하고, 1월 3일에는 사인회가 열려요. 시작 시간은 아직 발표되지 않았어요.",
+  "note": "1월 2일에는 팬 미트앤그리트와 사인회가, 1월 3일에는 중국 레전드 선수·스트리머 팀(957, Karsa, Misaya, Lwx, Fzzf)과의 표현경기가 열려요. 시작 시간은 아직 발표되지 않았어요.",
   "place": "중국 칭다오 둥팡잉두 영화산업단지(青岛东方影都)",
   "players": [
    "제우스",
@@ -2389,7 +2394,7 @@
   ],
   "time": "",
   "title": "T1 중국 투어 '万心同频' 칭다오",
-  "updatedAt": "2026-12-30T19:05:00Z"
+  "updatedAt": "2027-01-02T01:05:00Z"
  },
  {
   "id": "2027-01-09-t1-china-tour-nanjing",
